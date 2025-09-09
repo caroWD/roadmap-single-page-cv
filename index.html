@@ -48,20 +48,33 @@
     <link rel="stylesheet" href="./src/css/styles.css" type="text/css" />
   </head>
   <body>
-    <div class="container">
+    <div class="container" itemscope itemtype="https://schema.org/Person">
       <header>
         <hgroup>
-          <h1 class="title mb-4">
-            Carlos Andrés Rodríguez Olaya <sup>(caroWD)</sup>
+          <h1 class="title mb-4" itemprop="name">
+            <span itemprop="givenName">Carlos Andrés</span>
+            <span itemprop="familyName">Rodríguez Olaya</span>
+            <sup itemprop="alternateName">(caroWD)</sup>
           </h1>
-          <h2 class="mb-4 text-green">Junior Frontend Developer</h2>
+          <h2 class="mb-4 text-green" itemprop="jobTitle">
+            Junior Frontend Developer
+          </h2>
         </hgroup>
         <address>
+          <ul
+            class="list-decoration-none"
+            itemprop="address"
+            itemscope
+            itemtype="https://schema.org/PostalAddress"
+          >
+            <li itemprop="streetAddress">Barro Blanco trail</li>
+            <li itemprop="addressLocality">Santa Elena, Medellín</li>
+          </ul>
           <ul class="list-decoration-none mb-4">
-            <li>Barro Blanco trail</li>
-            <li>Santa Elena, Medellín</li>
-            <li><a href="tel:+573012456789">(+57)301 245 6789</a></li>
-            <li>
+            <li itemprop="telephone">
+              <a href="tel:+573012456789">(+57)301 245 6789</a>
+            </li>
+            <li itemprop="email">
               <a href="mailto:no_reply@carowd.com" target="_blank"
                 >no_reply@carowd.com</a
               >
@@ -72,19 +85,23 @@
       <main>
         <section>
           <h2 class="mb-4 text-green">Skils</h2>
-          <p class="mb-4">
+          <p class="mb-4" itemprop="skills">
             <abbr title="HyperText Markup Language">HTML</abbr>,
             <abbr title="Cascading Style Sheets">CSS</abbr>, JavaScript,
             TypeScript, React, Astro, Tailwind, Responsive Web Design,
             Accessibility, Figma, Git
           </p>
         </section>
-        <section>
+        <section
+          itemscope
+          itemtype="https://schema.org/EducationalOrganization"
+        >
           <h2 class="mb-4 text-green">Education</h2>
           <article>
             <h3 class="text-blue">
-              Fundación Universitaria Autónoma de las Américas, Medellín -
-              Advertising Communication Technologist
+              <span itemprop="name"
+                >Fundación Universitaria Autónoma de las Américas</span
+              >, Medellín - Advertising Communication Technologist
             </h3>
             <p>
               <time datetime="2011-07">July 2011</time> to
@@ -99,8 +116,9 @@
           </article>
           <article>
             <h3 class="text-blue">
-              Centro de Estudios Especializados CESDE, Medellín - Graphic Design
-              Technician
+              <span itemprop="name"
+                >Centro de Estudios Especializados CESDE</span
+              >, Medellín - Graphic Design Technician
             </h3>
             <p>
               <time datetime="2008-07">July 2008</time> to
@@ -135,7 +153,8 @@
           </article>
           <article>
             <h3 class="text-blue">
-              El Trece Proyecto Creativo, Medellín - Creative Designer
+              El Trece Proyecto Creativo, Medellín -
+              <span itemprop="hasOccupation">Creative Designer</span>
             </h3>
             <p class="mb-2">
               <time datetime="2018-03">March 2018</time> to
@@ -153,7 +172,8 @@
           </article>
           <article>
             <h3 class="text-blue">
-              MoralesCom LTDA, Medellín - Graphic Designer
+              MoralesCom LTDA, Medellín -
+              <span itemprop="hasOccupation">Graphic Designer</span>
             </h3>
             <p class="mb-2">
               <time datetime="2015-11">November 2015</time> to
